@@ -21,6 +21,8 @@ My GitHub activity graph recorded **2,298 contributions in the 12 months ending 
 
 ## Things I’ve built
 
+- **[Threadboard](https://threadboard-mac.vercel.app/#demo)** · An open-source SwiftUI app that puts Codex and Claude Code sessions into one local review queue. [Source code](https://github.com/akzarma/threadboard).
+- **[JCTSL Unofficial](https://jctsl-unofficial.site/)** · An independent, bilingual Jaipur bus tracker with a live map, route planning and stop-level arrival estimates.
 - **[Hello Tag](https://akzarma.github.io/projects/hellotag.html)** · A QR tag that lets someone contact a vehicle owner without either person sharing a phone number.
 - **[Claude Code conversation search](https://akzarma.github.io/blog/claude-find-conversation.html)** · A small Python tool to find and resume old sessions. I built it because I kept losing the thread I needed.
 - **On-device AI** · I was a [top-six solo finalist at an edge AI hackathon at GitHub HQ](https://akzarma.github.io/). I built an Android prototype that ran inference entirely on-device.
