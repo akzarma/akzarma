@@ -41,6 +41,7 @@ I’ve had **100+ pull requests merged across 80+ public repositories outside my
 ## Things I’ve built
 
 - **[Threadboard](https://threadboard-mac.vercel.app/#demo)** · An open-source SwiftUI app that puts Codex and Claude Code sessions into one local review queue. [Source code](https://github.com/akzarma/threadboard).
+- **[AirControl](https://github.com/akzarma/AirControl)** · Turns your iPhone into a trackpad, keyboard and media remote for your Mac. Pair with a QR code and use it in Safari.
 - **[JCTSL Unofficial](https://jctsl-unofficial.site/)** · An independent, bilingual Jaipur bus tracker with a live map, route planning and stop-level arrival estimates.
 - **[Hello Tag](https://akzarma.github.io/projects/hellotag.html)** · A QR tag that lets someone contact a vehicle owner without either person sharing a phone number.
 - **[Claude Code conversation search](https://akzarma.github.io/blog/claude-find-conversation.html)** · A small Python tool to find and resume old sessions. I built it because I kept losing the thread I needed.
