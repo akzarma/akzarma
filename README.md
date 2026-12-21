@@ -9,13 +9,22 @@ I build the parts of a product you can see and the parts you only notice when th
 ## Achievements
 
 [![GeoStats.jl Code Contributor](https://img.shields.io/badge/GeoStats.jl-Code%20Contributor-1D766D?style=flat-square)](https://github.com/JuliaEarth/GeoStats.jl/pull/605)
+[![Roots.jl v3.0.18 release contributor](https://img.shields.io/badge/Roots.jl-v3.0.18%20Contributor-9558B2?style=flat-square)](https://github.com/JuliaMath/Roots.jl/releases/tag/v3.0.18)
 [![GitHub HQ Edge AI Hackathon: Top 6 solo finalist](https://img.shields.io/badge/Edge%20AI%20Hackathon-Top%206%20Solo-7551A8?style=flat-square)](https://akzarma.github.io/)
-[![60+ merged public upstream pull requests](https://img.shields.io/badge/Upstream%20PRs-60%2B%20Merged-2559A8?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
-[![50+ public upstream repositories with a merged pull request](https://img.shields.io/badge/Upstream%20Repos-50%2B%20With%20Merges-455E7B?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
+[![100+ merged public upstream pull requests](https://img.shields.io/badge/Upstream%20PRs-100%2B%20Merged-2559A8?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
+[![80+ public upstream repositories with a merged pull request](https://img.shields.io/badge/Upstream%20Repos-80%2B%20With%20Merges-455E7B?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
 
 ## Open source
 
-My GitHub activity graph showed **2,982 contributions in 2026** as of 16 December. Separately, I had **61 merged PRs across 51 public repositories outside my account**. Here are a few of those changes:
+I’ve had **100+ pull requests merged across 80+ public repositories outside my account**, verified on 21 December 2026. That’s separate from the contribution graph on my GitHub profile.
+
+### Recently merged
+
+- **[Roots.jl](https://github.com/JuliaMath/Roots.jl/pull/573):** Fixed two root-finding methods so they stop at adjacent floating-point numbers even with zero tolerances. Shipped in [v3.0.18](https://github.com/JuliaMath/Roots.jl/releases/tag/v3.0.18), which lists my first contribution.
+- **[Sycamore](https://github.com/sycamore-rs/sycamore/pull/881):** Fixed a panic when a reactive scope is disposed from inside its own cleanup.
+- **[NPOI](https://github.com/nissl-lab/npoi/pull/2019):** Fixed spreadsheet `COUNTIF` not-equal comparisons across different cell value types.
+
+### Selected earlier work
 
 | Project | What I changed |
 | --- | --- |
@@ -27,7 +36,7 @@ My GitHub activity graph showed **2,982 contributions in 2026** as of 16 Decembe
 | [Meshes.jl](https://github.com/JuliaGeometry/Meshes.jl/pull/1498) | Fixed unions of overlapping members in multipolygon inputs. |
 | [go-text/typesetting](https://github.com/go-text/typesetting/pull/324) | Kept sideways text on a consistent baseline across lines. |
 
-[Browse my merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma)
+[Browse my merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
 
 ## Things I’ve built
 
