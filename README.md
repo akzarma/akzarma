@@ -13,10 +13,14 @@ I build the parts of a product you can see and the parts you only notice when th
 [![GitHub HQ Edge AI Hackathon: Top 6 solo finalist](https://img.shields.io/badge/Edge%20AI%20Hackathon-Top%206%20Solo-7551A8?style=flat-square)](https://akzarma.github.io/)
 [![100+ merged public upstream pull requests](https://img.shields.io/badge/Upstream%20PRs-100%2B%20Merged-2559A8?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
 [![80+ public upstream repositories with a merged pull request](https://img.shields.io/badge/Upstream%20Repos-80%2B%20With%20Merges-455E7B?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
+[![2026 YTD private contributions: 2,000+](https://img.shields.io/badge/2026%20YTD%20private%20contributions-2%2C000%2B-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2026-12-01&to=2026-12-31#year-link-2026)
+[![2025 private contributions: 621](https://img.shields.io/badge/2025%20private%20contributions-621-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2025-12-01&to=2025-12-31#year-link-2025)
+[![2024 private contributions: 680](https://img.shields.io/badge/2024%20private%20contributions-680-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2024-12-01&to=2024-12-31#year-link-2024)
+[![2023 private contributions: 1,216](https://img.shields.io/badge/2023%20private%20contributions-1%2C216-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2023-12-01&to=2023-12-31#year-link-2023)
 
 ## Open source
 
-I’ve had **105 pull requests merged across 88 public repositories outside my account**, verified on 21 December 2026. That’s separate from the contribution graph on my GitHub profile.
+I’ve had **100+ pull requests merged across 80+ public repositories outside my account**, verified on 21 December 2026. That’s separate from the contribution graph on my GitHub profile.
 
 ### Recently merged
 
@@ -37,10 +41,6 @@ I’ve had **105 pull requests merged across 88 public repositories outside my a
 | [go-text/typesetting](https://github.com/go-text/typesetting/pull/324) | Kept sideways text on a consistent baseline across lines. |
 
 [Browse my merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
-
-## Private contributions
-
-GitHub recorded **2,255 private contributions in 2026** as of 21 December. This is a contribution-graph count, not a count of merged pull requests.
 
 ## Things I’ve built
 
