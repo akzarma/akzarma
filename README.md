@@ -10,9 +10,11 @@ I build the parts of a product you can see and the parts you only notice when th
 
 [![GeoStats.jl Code Contributor](https://img.shields.io/badge/GeoStats.jl-Code%20Contributor-1D766D?style=flat-square)](https://github.com/JuliaEarth/GeoStats.jl/pull/605)
 [![Roots.jl v3.0.18 release contributor](https://img.shields.io/badge/Roots.jl-v3.0.18%20Contributor-9558B2?style=flat-square)](https://github.com/JuliaMath/Roots.jl/releases/tag/v3.0.18)
+[![Nest CLI 12.1.0 release contributor](https://img.shields.io/badge/Nest%20CLI-12.1.0%20Contributor-E0234E?style=flat-square)](https://github.com/nestjs/nest-cli/releases/tag/12.1.0)
+[![tsdown v0.23.13 release contributor](https://img.shields.io/badge/tsdown-v0.23.13%20Contributor-455E7B?style=flat-square)](https://github.com/rolldown/tsdown/releases/tag/v0.23.13)
 [![GitHub HQ Edge AI Hackathon: Top 6 solo finalist](https://img.shields.io/badge/Edge%20AI%20Hackathon-Top%206%20Solo-7551A8?style=flat-square)](https://akzarma.github.io/)
-[![100+ merged public upstream pull requests](https://img.shields.io/badge/Upstream%20PRs-100%2B%20Merged-2559A8?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
-[![80+ public upstream repositories with a merged pull request](https://img.shields.io/badge/Upstream%20Repos-80%2B%20With%20Merges-455E7B?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
+[![140+ merged public upstream pull requests](https://img.shields.io/badge/Upstream%20PRs-140%2B%20Merged-2559A8?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
+[![110+ public upstream repositories with a merged pull request](https://img.shields.io/badge/Upstream%20Repos-110%2B%20With%20Merges-455E7B?style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
 [![2026 YTD private contributions: 2,000+](https://img.shields.io/badge/2026%20YTD%20private%20contributions-2%2C000%2B-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2026-12-01&to=2026-12-31#year-link-2026)
 [![2025 private contributions: 621](https://img.shields.io/badge/2025%20private%20contributions-621-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2025-12-01&to=2025-12-31#year-link-2025)
 [![2024 private contributions: 680](https://img.shields.io/badge/2024%20private%20contributions-680-6E5494?style=flat-square)](https://github.com/akzarma?tab=overview&from=2024-12-01&to=2024-12-31#year-link-2024)
@@ -20,13 +22,14 @@ I build the parts of a product you can see and the parts you only notice when th
 
 ## Open source
 
-I’ve had **100+ pull requests merged across 80+ public repositories outside my account**, verified on 21 December 2026. That’s separate from the contribution graph on my GitHub profile.
+I’ve had **140+ pull requests merged across 110+ public repositories outside my account**, verified on 28 December 2026. That’s separate from the contribution graph on my GitHub profile.
 
 ### Recently merged
 
-- **[Roots.jl](https://github.com/JuliaMath/Roots.jl/pull/573):** Fixed two root-finding methods so they stop at adjacent floating-point numbers even with zero tolerances. Shipped in [v3.0.18](https://github.com/JuliaMath/Roots.jl/releases/tag/v3.0.18), which lists my first contribution.
-- **[Sycamore](https://github.com/sycamore-rs/sycamore/pull/881):** Fixed a panic when a reactive scope is disposed from inside its own cleanup.
-- **[NPOI](https://github.com/nissl-lab/npoi/pull/2019):** Fixed spreadsheet `COUNTIF` not-equal comparisons across different cell value types.
+- **[Nest CLI](https://github.com/nestjs/nest-cli/pull/3815):** Fixed signal forwarding so stopping an app reaches its entire process tree. Shipped in [12.1.0](https://github.com/nestjs/nest-cli/releases/tag/12.1.0).
+- **[tsdown](https://github.com/rolldown/tsdown/pull/1143):** Fixed external CSS composition resolution in Vue single-file component modules. Shipped in [v0.23.13](https://github.com/rolldown/tsdown/releases/tag/v0.23.13).
+- **[Apache Hudi](https://github.com/apache/hudi-rs/pull/1663):** Fixed Parquet compression configuration so `lz4_raw` selects LZ4_RAW rather than falling back to Zstandard.
+- **[GoPDF](https://github.com/signintech/gopdf/pull/365):** Fixed intermittent crashes and incorrect pages when importing repeated PDF streams.
 
 ### Selected earlier work
 
