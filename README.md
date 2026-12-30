@@ -45,6 +45,21 @@ I’ve had **140+ pull requests merged across 110+ public repositories outside m
 
 [Browse my merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aakzarma+-user%3Aakzarma)
 
+## Open-source financial security tooling
+
+A series of early, MIT-licensed Python libraries for reviewing financial and security controls. Each includes a CLI, a library API, synthetic examples and automated tests.
+
+| Library | Focus |
+| --- | --- |
+| [LedgerProof](https://github.com/akzarma/ledgerproof) | Double-entry journal checks and settlement reconciliation |
+| [PolicyProof](https://github.com/akzarma/policyproof) | Independent approval and change-review evidence |
+| [VendorBoundary](https://github.com/akzarma/vendorboundary) | Third-party inventory and attestation review |
+| [PrivacyScope](https://github.com/akzarma/privacyscope) | Schema-based redaction and retention checks |
+| [RecoveryProof](https://github.com/akzarma/recoveryproof) | Synthetic restore-drill evidence and recovery objectives |
+| [IncidentEvidence](https://github.com/akzarma/incidentevidence) | Claim provenance and human-review tracking |
+
+Contributions and feedback are welcome. These are independently developed tools, not audited production security products.
+
 ## Things I’ve built
 
 - **[Threadboard](https://threadboard-mac.vercel.app/#demo)** · An open-source SwiftUI app that puts Codex and Claude Code sessions into one local review queue. [Source code](https://github.com/akzarma/threadboard).
